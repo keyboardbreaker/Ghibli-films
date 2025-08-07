@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 import { FilmService } from '../services/film.service';
 import { Film } from '../models/film.model';
-import { CommonModule } from '@angular/common';
+
 @Component({
   selector: 'app-film-finder',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './film-finder.component.html',
   styleUrls: ['./film-finder.component.scss']
 })
