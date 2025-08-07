@@ -1,0 +1,32 @@
+.container {
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+  }
+  
+  .filters {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+    margin-bottom: 2rem;
+  }
+  
+  .film-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .film-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    background: #f9f9f9;
+  }
+  
+  .film-card img {
+    max-width: 100%;
+    border-radius: 5px;
+  }
+  
